@@ -1,5 +1,5 @@
 module "ec2_instance" {
-  source  = "terraform-aws-modules/ec2-instance/aws"
+  source  = "terraform-modules/ec2-instance/aws"
 
   name = "workstation-eksctl"
   ami = data.aws_ami.centos8.id
